@@ -1,0 +1,8 @@
+{
+  "name": "purescript-mycroft-z3-wasm",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "z3-solver": "^5.0.0"
+  }
+}
