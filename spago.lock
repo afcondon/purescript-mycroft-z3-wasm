@@ -18,7 +18,7 @@
               "maybe": ">=6.0.0 <7.0.0"
             },
             {
-              "mycroft": ">=0.1.0 <0.2.0"
+              "mycroft": ">=0.1.0 <2.0.0"
             },
             {
               "prelude": ">=6.0.2 <7.0.0"
@@ -685,7 +685,7 @@
       }
     },
     "extra_packages": {
-      "mycroft": "0.1.1"
+      "mycroft": "1.1.0"
     }
   },
   "packages": {
@@ -1050,8 +1050,8 @@
     },
     "mycroft": {
       "type": "registry",
-      "version": "0.1.1",
-      "integrity": "sha256-N+hj1tbnNFezlrYp2yOk0gZm172P3baHRHjepu87T84=",
+      "version": "1.1.0",
+      "integrity": "sha256-MX7jOxiZs+MtmB9+1Y/l3j5TFRfR2kgsCm1Km0PPEIE=",
       "dependencies": [
         "aff",
         "arrays",
@@ -1059,6 +1059,7 @@
         "either",
         "exceptions",
         "foldable-traversable",
+        "integers",
         "lists",
         "maybe",
         "ordered-collections",
