@@ -5,7 +5,7 @@ package:
     WebAssembly) behind the same Solver interface — mycroft without a native
     binary, in Node today and the browser tomorrow.
   publish:
-    version: 0.1.0
+    version: 0.1.1
     license: MIT
     location:
       githubOwner: afcondon
