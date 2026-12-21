@@ -30,6 +30,5 @@ package:
       - ordered-collections
 workspace:
   packageSet:
-    registry: 77.13.1
-  extraPackages:
-    mycroft: "1.1.0"
+    registry: 87.4.0
+  extraPackages: {}
